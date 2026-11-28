@@ -1,6 +1,9 @@
-2026-11-28T22:54:41Z
+2026-11-28T23:04:47Z
 fd: con clave
-busqueda: ligas={} ultima=2026-11-28T10:04:56Z cada=24h oddsapi_pausa=False oddspapi_ok=False (dia 9/7) ligas=5
+busqueda: ligas={'soccer_uefa_champs_league': 'turno', 'basketball_nba': 'turno'} ultima=2026-11-28T10:04:56Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 0/7) ligas=5
+soccer_uefa_champs_league: sin partidos en las próximas 36 h según el calendario (no gasto consulta)
+valor basketball_nba: 6 partidos (2 sin Pinnacle, con consenso) (5 en ventana), casas ['betfair_ex_eu', 'betfair_sb_uk', 'betsson', 'codere_it', 'leovegas_se', 'sport888', 'unibet_fr', 'williamhill', 'winamax_fr'], mejor valor en ventana -0.2 %, candidatas 0
 oddspapi: usadas 0 en esta pasada, 229 este mes de 250
-cuotas: usadas 0, quedan 46, pausa False
-cobradas 0, abiertas 43, lab filas 9480, gen 765563
+cuotas: usadas 2, quedan 43, pausa False
+nuevas: auto 1, baloncesto 2, cerca 2, consenso 1, control 5, francotirador 1
+cobradas 3, abiertas 40, lab filas 9564, gen 765763
