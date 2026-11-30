@@ -1,6 +1,6 @@
-2026-11-30T21:32:50Z
+2026-11-30T21:42:58Z
 fd: con clave
 busqueda: ligas={} ultima=2026-11-30T16:12:47Z cada=24h oddsapi_pausa=False oddspapi_ok=False (dia 6/6) ligas=5
 oddspapi: usadas 0 en esta pasada, 244 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-cobradas 0, abiertas 48, lab filas 10250, gen 821134
+cobradas 0, abiertas 48, lab filas 10250, gen 821334
