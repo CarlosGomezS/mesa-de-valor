@@ -1,9 +1,6 @@
-2026-11-30T23:04:16Z
+2026-11-30T23:14:37Z
 fd: con clave
-busqueda: ligas={'soccer_uefa_champs_league': 'turno', 'basketball_nba': 'partidos pronto'} ultima=2026-11-30T16:12:47Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 0/6) ligas=5
-op soccer_uefa_champs_league: sin partidos según football-data, no gasto consulta
-op basketball_nba: 7 partidos
-valor basketball_nba: 7 partidos (0 sin Pinnacle, con consenso) (7 en ventana), casas ['bet365'], mejor valor en ventana -2.8 %, candidatas 0
-oddspapi: usadas 5 en esta pasada, 249 este mes de 250
+busqueda: ligas={} ultima=2026-11-30T23:04:16Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 5/6) ligas=5
+oddspapi: usadas 0 en esta pasada, 249 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-cobradas 0, abiertas 36, lab filas 10258, gen 822934
+cobradas 0, abiertas 36, lab filas 10258, gen 823134
