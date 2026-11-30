@@ -1,6 +1,7 @@
-2026-11-30T11:53:00Z
+2026-11-30T12:03:08Z
 fd: con clave
-busqueda: ligas={} ultima=2026-11-30T09:58:28Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 0/6) ligas=5
+busqueda: ligas={'soccer_spain_la_liga': 'partidos pronto'} ultima=2026-11-30T09:58:28Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 0/6) ligas=5
+valor soccer_spain_la_liga: 1 partidos (0 sin Pinnacle, con consenso) (1 en ventana), casas ['betfair_ex_eu', 'betfair_sb_uk', 'betsson', 'codere_it', 'leovegas_se', 'unibet_fr', 'williamhill', 'winamax_fr'], mejor valor en ventana -2.3 %, candidatas 0
 oddspapi: usadas 0 en esta pasada, 238 este mes de 250
-cuotas: usadas 0, quedan 16, pausa False
-cobradas 0, abiertas 32, lab filas 10092, gen 809534
+cuotas: usadas 1, quedan 15, pausa False
+cobradas 0, abiertas 32, lab filas 10114, gen 809734
