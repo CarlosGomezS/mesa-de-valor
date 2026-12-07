@@ -1,8 +1,6 @@
-2026-12-07T23:16:40Z
+2026-12-07T23:24:23Z
 fd: con clave
-fd soccer_spain_la_liga: pedidos 1, encontrados 1
-busqueda: ligas={} ultima=2026-12-07T23:06:36Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 5/7) ligas=5
-op basketball_nba: 4 partidos
-oddspapi: usadas 3 en esta pasada, 67 este mes de 250
+busqueda: ligas={} ultima=2026-12-07T23:06:36Z cada=24h oddsapi_pausa=False oddspapi_ok=False (dia 8/7) ligas=5
+oddspapi: usadas 0 en esta pasada, 67 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-cobradas 1, abiertas 22, lab filas 10385, gen 1004148
+cobradas 0, abiertas 22, lab filas 10385, gen 1004348
