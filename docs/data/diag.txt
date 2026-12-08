@@ -1,6 +1,7 @@
-2026-12-08T03:43:46Z
+2026-12-08T03:54:08Z
 fd: con clave
+espn basketball_nba: 4 terminados, apuestas pendientes 9, lab 3/1
 busqueda: ligas={} ultima=2026-12-07T23:06:36Z cada=24h oddsapi_pausa=False oddspapi_ok=False (dia 8/7) ligas=5
 oddspapi: usadas 0 en esta pasada, 67 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-cobradas 0, abiertas 22, lab filas 10385, gen 1009348
+cobradas 20, abiertas 2, lab filas 10385, gen 1009548
