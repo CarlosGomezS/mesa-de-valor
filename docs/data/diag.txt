@@ -1,6 +1,8 @@
-2026-12-10T09:53:06Z
+2026-12-10T10:03:28Z
 fd: con clave
-busqueda: ligas={} ultima=2026-12-09T23:06:54Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 6/7) ligas=5
-oddspapi: usadas 0 en esta pasada, 81 este mes de 250
+fd soccer_epl: pedidos 1, encontrados 0
+busqueda: ligas={'handball_germany_bundesliga': 'partidos pronto'} ultima=2026-12-09T23:06:54Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 6/7) ligas=5
+op handball_germany_bundesliga: 0 partidos
+oddspapi: usadas 3 en esta pasada, 84 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-cobradas 0, abiertas 1, lab filas 10392, gen 1069981
+cobradas 0, abiertas 1, lab filas 10392, gen 1070157
