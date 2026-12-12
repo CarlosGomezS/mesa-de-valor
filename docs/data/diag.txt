@@ -1,15 +1,6 @@
-2026-12-12T23:05:07Z
+2026-12-12T23:15:17Z
 fd: con clave
-busqueda: ligas={'soccer_uefa_champs_league': 'turno', 'basketball_nba': 'turno', 'soccer_spain_la_liga': 'turno', 'soccer_epl': 'turno', 'handball_germany_bundesliga': 'turno'} ultima=2026-12-11T23:06:17Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 0/7) ligas=5
-op soccer_uefa_champs_league: sin partidos según football-data, no gasto consulta
-op versión v4
-op deportes soccer=10, basketball=11, tennis=12, handball=22
-op ligas encontradas 13/15
-op mercados soccer=101, basketball=111, tennis=121, handball=223
-op casas sport888->888sport.es (.es), bet365->bet365.es (.es), betfair_ex_eu->betfair-ex, betfair_sb_uk->betfair.es (.es), betsson->betsson, betway->betway.es (.es), codere_it->codere.es (.es), leovegas->leovegas.es (.es), pinnacle->pinnacle, williamhill->williamhill, winamax_fr->winamax.es (.es)
-op basketball_nba: 7 partidos
-valor basketball_nba: 7 partidos (0 sin Pinnacle, con consenso) (7 en ventana), casas ['bet365'], mejor valor en ventana -3.9 %, candidatas 0
-oddspapi: usadas 9 en esta pasada, 111 este mes de 250
+busqueda: ligas={} ultima=2026-12-12T23:05:07Z cada=24h oddsapi_pausa=False oddspapi_ok=False (dia 9/7) ligas=5
+oddspapi: usadas 0 en esta pasada, 111 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-nuevas: control 7
-cobradas 0, abiertas 0, lab filas 10463, gen 1138965
+cobradas 0, abiertas 7, lab filas 10463, gen 1139165
