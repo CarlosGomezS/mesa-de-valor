@@ -1,6 +1,8 @@
-2026-12-14T22:13:53Z
+2026-12-14T22:24:13Z
 fd: con clave
+fd soccer_epl: pedidos 1, encontrados 1
+fd soccer_spain_la_liga: pedidos 1, encontrados 0
 busqueda: ligas={} ultima=2026-12-13T23:00:21Z cada=24h oddsapi_pausa=False oddspapi_ok=False (dia 7/7) ligas=5
 oddspapi: usadas 0 en esta pasada, 118 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-cobradas 0, abiertas 2, lab filas 10469, gen 1190357
+cobradas 1, abiertas 1, lab filas 10469, gen 1190549
