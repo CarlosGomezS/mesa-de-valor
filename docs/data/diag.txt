@@ -1,9 +1,7 @@
-2026-12-17T23:11:12Z
+2026-12-17T23:21:37Z
 fd: con clave
-busqueda: ligas={'basketball_nba': 'turno'} ultima=2026-12-17T23:00:51Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 1/7) ligas=5
+busqueda: ligas={} ultima=2026-12-17T23:11:12Z cada=24h oddsapi_pausa=False oddspapi_ok=True (dia 4/7) ligas=5
 op basketball_nba: 3 partidos
-valor basketball_nba: 3 partidos (0 sin Pinnacle, con consenso) (3 en ventana), casas ['winamax_fr'], mejor valor en ventana -1.4 %, candidatas 0
-oddspapi: usadas 3 en esta pasada, 143 este mes de 250
+oddspapi: usadas 3 en esta pasada, 146 este mes de 250
 cuotas: usadas 0, quedan 10, pausa False
-nuevas: agresivo 2, baloncesto 2, cerca 2, control 3, estricto 2, favoritos 2, francotirador 1, medias 1, plano 2, valor 2, volumen 2
-cobradas 0, abiertas 0, lab filas 10553, gen 1274788
+cobradas 0, abiertas 21, lab filas 10553, gen 1274958
